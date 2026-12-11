@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ulam numbers: the first 10^8 terms, the hidden frequency, and the published claims rechecked</title>
+    <meta
+      name="description"
+      content="1, 2, 3, 4, 6, 8, 11, 13, 16, 18, 26, … Every Ulam number up to 1.36·10^9 by an exact phase-binned search in plain JavaScript, Steinerberger's hidden frequency refined from the data, and the claims on Wikipedia and the OEIS rechecked."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141518'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%237fc4d9'%3EU%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Ulam numbers <span>the first 10⁸, rechecked</span></h1>
+        <p class="sub">
+          Start with <b>1, 2</b>. The next term is the smallest number above the last one that is a sum of two distinct
+          earlier terms <b>in exactly one way</b>: 3, 4, 6, 8, 11, 13, 16, 18, 26, … Nobody knows their density or why
+          the terms keep away from half of every turn of <b>λ ≈ 2.5714474995</b>.
+        </p>
+        <p class="sub" id="lede"></p>
+      </header>
+
+      <div id="wrap">
+        <div class="stage">
+          <h3>the number line, folded <span class="dim">— one row per <span id="wLabel">216</span> integers; a dot is an Ulam number, coloured by its phase λ·u mod 2π</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">row width <select id="gridW"></select></label>
+              <label class="sel">start at <input id="gridStart" class="short mono" value="0" /></label>
+              <button data-start="0">0</button>
+              <button data-start="60000">60,000</button>
+              <button data-start="1000000000">10⁹</button>
+            </div>
+            <canvas id="grid" width="1296" height="480" aria-label="Ulam numbers folded into rows"></canvas>
+            <div id="gridTip" class="tip" hidden></div>
+            <p id="gridNote" class="small dim"></p>
+          </div>
+
+          <h3>where the terms sit on the circle <span class="dim">— histogram of θ·u mod 2π</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">θ <input id="theta" type="range" min="0" max="10000" step="1" value="0" /></label>
+              <span id="thetaVal" class="mono"></span>
+              <button id="thetaLam" class="primary">λ</button>
+              <button id="thetaWil">5λ − 4π</button>
+              <button id="thetaOne">1.0</button>
+            </div>
+            <canvas id="hist" width="1280" height="300" aria-label="phase histogram"></canvas>
+            <p id="histNote" class="small dim"></p>
+          </div>
+
+          <h3>the spectrum <span class="dim">— |Σ e^{iθu}| / K for θ in (0, π], every term below 2²⁴</span></h3>
+          <div class="panel">
+            <canvas id="spec" width="1280" height="260" aria-label="spectrum of the Ulam numbers"></canvas>
+            <p id="specNote" class="small dim"></p>
+          </div>
+
+          <h3>run the search here <span class="dim">— the same exact phase-binned code, in a Web Worker</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">up to <select id="runN"></select></label>
+              <button id="run" class="primary">Find every Ulam number</button>
+            </div>
+            <div id="runOut" class="dim">Up to 10⁷ takes a few seconds; the textbook loop needs about half an hour for the same range.</div>
+          </div>
+
+          <h3>the regular cousins U(2, v) <span class="dim">— a shift register over GF(2)</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">v <select id="regV"></select></label>
+              <button id="reg" class="primary">Find the period</button>
+            </div>
+            <div id="regOut" class="dim"></div>
+            <div class="scroll"><table id="regTable"></table></div>
+          </div>
+        </div>
+
+        <div class="side">
+          <h3>how many, up to x</h3>
+          <div class="panel"><div class="scroll"><table id="countTable"></table></div></div>
+          <h3>record gaps</h3>
+          <div class="panel"><div class="scroll"><table id="gapTable"></table></div></div>
+          <h3>published claims <span class="dim">— rechecked</span></h3>
+          <div class="panel"><div id="checks" class="scroll"></div></div>
+        </div>
+      </div>
+
+      <footer>
+        Source, search code and data:
+        <a href="https://github.com/sen-ltd/ulam-sequence">github.com/sen-ltd/ulam-sequence</a> · MIT · SEN LLC
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,560 @@
+{
+ "summary": {
+  "reached": 1360000000,
+  "terms": 100601777,
+  "last": 1359999942,
+  "checkpoints": [
+   {
+    "x": 10,
+    "count": 6,
+    "zero": 0,
+    "seconds": 0
+   },
+   {
+    "x": 20,
+    "count": 10,
+    "zero": 0,
+    "seconds": 0
+   },
+   {
+    "x": 50,
+    "count": 16,
+    "zero": 6,
+    "seconds": 0
+   },
+   {
+    "x": 100,
+    "count": 26,
+    "zero": 10,
+    "seconds": 0
+   },
+   {
+    "x": 200,
+    "count": 41,
+    "zero": 20,
+    "seconds": 0
+   },
+   {
+    "x": 500,
+    "count": 80,
+    "zero": 52,
+    "seconds": 0
+   },
+   {
+    "x": 1000,
+    "count": 125,
+    "zero": 130,
+    "seconds": 0
+   },
+   {
+    "x": 2000,
+    "count": 216,
+    "zero": 289,
+    "seconds": 0
+   },
+   {
+    "x": 5000,
+    "count": 451,
+    "zero": 827,
+    "seconds": 1
+   },
+   {
+    "x": 10000,
+    "count": 827,
+    "zero": 1754,
+    "seconds": 1
+   },
+   {
+    "x": 20000,
+    "count": 1592,
+    "zero": 3546,
+    "seconds": 1
+   },
+   {
+    "x": 50000,
+    "count": 3869,
+    "zero": 9029,
+    "seconds": 1
+   },
+   {
+    "x": 100000,
+    "count": 7584,
+    "zero": 18298,
+    "seconds": 1
+   },
+   {
+    "x": 200000,
+    "count": 14975,
+    "zero": 36856,
+    "seconds": 1
+   },
+   {
+    "x": 500000,
+    "count": 37103,
+    "zero": 92853,
+    "seconds": 1
+   },
+   {
+    "x": 1000000,
+    "count": 74084,
+    "zero": 185879,
+    "seconds": 2
+   },
+   {
+    "x": 2000000,
+    "count": 147960,
+    "zero": 372524,
+    "seconds": 2
+   },
+   {
+    "x": 5000000,
+    "count": 370468,
+    "zero": 930434,
+    "seconds": 3
+   },
+   {
+    "x": 10000000,
+    "count": 740368,
+    "zero": 1861314,
+    "seconds": 4
+   },
+   {
+    "x": 20000000,
+    "count": 1480094,
+    "zero": 3724096,
+    "seconds": 8
+   },
+   {
+    "x": 50000000,
+    "count": 3698669,
+    "zero": 9312918,
+    "seconds": 19
+   },
+   {
+    "x": 100000000,
+    "count": 7399353,
+    "zero": 18623068,
+    "seconds": 42
+   },
+   {
+    "x": 200000000,
+    "count": 14795603,
+    "zero": 37246628,
+    "seconds": 109
+   },
+   {
+    "x": 500000000,
+    "count": 36985013,
+    "zero": 93124559,
+    "seconds": 510
+   },
+   {
+    "x": 675905508,
+    "count": 50000071,
+    "zero": 125880339,
+    "seconds": 859
+   },
+   {
+    "x": 1000000000,
+    "count": 73976842,
+    "zero": 186241265,
+    "seconds": 1755
+   },
+   {
+    "x": 1360000000,
+    "count": 100601777,
+    "zero": 253294610,
+    "seconds": 2934
+   }
+  ],
+  "zeroFirst": [
+   23,
+   25,
+   33,
+   35,
+   43,
+   45,
+   67,
+   92,
+   94,
+   96,
+   111,
+   121,
+   136,
+   143,
+   160,
+   165,
+   170,
+   172,
+   187,
+   194,
+   204,
+   226,
+   231,
+   248,
+   265,
+   270,
+   280,
+   287,
+   292,
+   297
+  ],
+  "records": [
+   {
+    "n": 1,
+    "from": 1,
+    "gap": 1
+   },
+   {
+    "n": 4,
+    "from": 4,
+    "gap": 2
+   },
+   {
+    "n": 6,
+    "from": 8,
+    "gap": 3
+   },
+   {
+    "n": 10,
+    "from": 18,
+    "gap": 8
+   },
+   {
+    "n": 14,
+    "from": 38,
+    "gap": 9
+   },
+   {
+    "n": 24,
+    "from": 87,
+    "gap": 10
+   },
+   {
+    "n": 29,
+    "from": 114,
+    "gap": 12
+   },
+   {
+    "n": 35,
+    "from": 155,
+    "gap": 20
+   },
+   {
+    "n": 54,
+    "from": 282,
+    "gap": 27
+   },
+   {
+    "n": 107,
+    "from": 751,
+    "gap": 30
+   },
+   {
+    "n": 122,
+    "from": 949,
+    "gap": 34
+   },
+   {
+    "n": 150,
+    "from": 1257,
+    "gap": 39
+   },
+   {
+    "n": 181,
+    "from": 1553,
+    "gap": 41
+   },
+   {
+    "n": 207,
+    "from": 1858,
+    "gap": 42
+   },
+   {
+    "n": 231,
+    "from": 2178,
+    "gap": 69
+   },
+   {
+    "n": 439,
+    "from": 4800,
+    "gap": 78
+   },
+   {
+    "n": 486,
+    "from": 5384,
+    "gap": 100
+   },
+   {
+    "n": 1509,
+    "from": 18796,
+    "gap": 122
+   },
+   {
+    "n": 2929,
+    "from": 37562,
+    "gap": 137
+   },
+   {
+    "n": 4952,
+    "from": 64420,
+    "gap": 262
+   },
+   {
+    "n": 18857,
+    "from": 252719,
+    "gap": 315
+   },
+   {
+    "n": 69180,
+    "from": 933709,
+    "gap": 587
+   },
+   {
+    "n": 21431879,
+    "from": 289738117,
+    "gap": 609
+   },
+   {
+    "n": 24576523,
+    "from": 332250401,
+    "gap": 631
+   },
+   {
+    "n": 49395953,
+    "from": 667752899,
+    "gap": 758
+   },
+   {
+    "n": 51744075,
+    "from": 699497052,
+    "gap": 890
+   },
+   {
+    "n": 71482877,
+    "from": 966290117,
+    "gap": 1083
+   }
+  ],
+  "seconds": 2934
+ },
+ "checks": [
+  {
+   "id": "self-brute",
+   "source": "this repo",
+   "claim": "The binned census agrees with the textbook O(N·k) loop",
+   "result": "identical up to 10^6 (74,084 terms, 185,879 numbers with no way)",
+   "status": "holds"
+  },
+  {
+   "id": "wp-first-terms",
+   "source": "Wikipedia \"Ulam number\"",
+   "claim": "The first terms: 1, 2, 3, 4, 6, 8, 11, 13, …, 282",
+   "result": "54 listed terms all match",
+   "status": "holds"
+  },
+  {
+   "id": "wp-not-sum-of-prior-two",
+   "source": "Wikipedia (Recaman 1973)",
+   "claim": "Apart from 1 + 2 = 3, no Ulam number is the sum of the two terms right before it",
+   "result": "holds for all 100,601,777 terms",
+   "status": "holds"
+  },
+  {
+   "id": "wp-triangle",
+   "source": "Wikipedia (OEIS A330909)",
+   "claim": "For n > 2 any three consecutive Ulam numbers are the sides of a triangle",
+   "result": "holds for all 100,601,774 triples",
+   "status": "holds"
+  },
+  {
+   "id": "wp-complete",
+   "source": "Wikipedia (Gibbs & McCranie 2017)",
+   "claim": "U(n) ≤ U(n−1) + U(n−3) for n > 3, so U(n) < 2·U(n−1) and every n > 1 has an Ulam number in [n, 2n)",
+   "result": "bound holds for all 100,601,777 terms; largest U(n)/U(n−1) after n = 3 is 1.5000; [n, 2n) rule holds for every n ≤ 1,359,999,942",
+   "status": "holds"
+  },
+  {
+   "id": "wp-five-window",
+   "source": "Wikipedia (Gibbs & McCranie 2017)",
+   "claim": "Among any 5 consecutive integers i … i+4 with i > 4 at most 2 are Ulam numbers",
+   "result": "holds up to 1,360,000,000",
+   "status": "holds"
+  },
+  {
+   "id": "wp-bounds",
+   "source": "Wikipedia (Gibbs & McCranie 2017)",
+   "claim": "5n/2 − 7 ≤ U(n) ≤ N(n+1), N = Narayana's cows 1, 1, 1, 2, 3, 4, 6, 9, …",
+   "result": "lower bound holds for all 100,601,777 terms (it is loose: U(n) ≈ 13.5·n); upper bound holds, with equality only at n = 1, 2, 3, 4, 5",
+   "status": "holds"
+  },
+  {
+   "id": "wp-density",
+   "source": "Wikipedia; OEIS A002858 (McCranie)",
+   "claim": "The density seems to be about 0.07398 (Wikipedia); it hovers near 0.074 up to 6.759·10^8 (OEIS)",
+   "result": "100,601,777 terms up to 1,360,000,000: density 0.073972; 0.07408 at 1e+6, 0.07404 at 1e+7, 0.07399 at 1e+8, 0.07398 at 1e+9",
+   "status": "holds"
+  },
+  {
+   "id": "steinerberger-cos",
+   "source": "Steinerberger 2015; Wikipedia",
+   "claim": "cos(2.5714474995·U(n)) < 0 for the first 10^7 Ulam numbers except 2, 3, 47, 69",
+   "result": "exceptions in the first 10,000,000: {2, 3, 47, 69}",
+   "status": "holds"
+  },
+  {
+   "id": "wp-cos-1e9",
+   "source": "Wikipedia \"Ulam number\" (Hidden structure)",
+   "claim": "\"this has now been verified for the first 10^9 Ulam numbers\" (the same inequality with the printed 2.5714474995)",
+   "result": "with the printed constant it first fails at U(37,952,255) = 513,066,034 (cos = 0.0017) and fails for 14,527,063 of the first 100,601,777 terms: the printed λ is 1.02e-9 too large, so λ·u drifts by 0.222 turn by U = 1,359,999,942. With the refined λ = 2.57144749848 the exceptions are only 2, 3, 47, 69 (largest other cos: -0.0353)",
+   "status": "partly"
+  },
+  {
+   "id": "oeis-A002858-bfile",
+   "source": "OEIS A002858 b-file (McCranie)",
+   "claim": "a(1..10000), the Ulam numbers up to 132,788",
+   "result": "all 10,000 match",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A072832-bfile",
+   "source": "OEIS A072832 b-file",
+   "claim": "first differences 1..10000",
+   "result": "all 10,000 match",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-a(4952)",
+   "source": "OEIS A002858 (Knuth 2006)",
+   "claim": "a(4,952) = 64,420",
+   "result": "a(4,952) = 64,420",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-a(4953)",
+   "source": "OEIS A002858 (Knuth 2006)",
+   "claim": "a(4,953) = 64,682",
+   "result": "a(4,953) = 64,682",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-a(50000000)",
+   "source": "OEIS A002858 (McCranie 2012)",
+   "claim": "a(50,000,000) = 675,904,508",
+   "result": "a(50,000,000) = 675,904,508",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-a(100000000)",
+   "source": "OEIS A002858 (McCranie 2012)",
+   "claim": "a(100,000,000) = 1,351,856,726",
+   "result": "a(100,000,000) = 1,351,856,726",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-knuth-gap",
+   "source": "OEIS A002858 (Knuth 2006)",
+   "claim": "There is a gap of 315 between a(18857) and a(18858)",
+   "result": "a(18857) = 252,719, a(18858) = 253,034, gap 315",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-consecutive",
+   "source": "OEIS A002858 (McCranie 2001, 2016)",
+   "claim": "1, 2, 3, 47 are the only x < 6.759·10^8 with x and x + 1 both Ulam numbers (also in the first 2.8·10^10 terms)",
+   "result": "x = 1, 2, 3, 47 up to 1,360,000,000",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-consecutive-sum",
+   "source": "OEIS A002858 (McCranie 2016)",
+   "claim": "3 = 1 + 2 and 131 = 62 + 69 are the only Ulam numbers that are a sum of two consecutive Ulam numbers",
+   "result": "3 = 1 + 2, 131 = 62 + 69 (all 50,302,658 consecutive pairs with sum ≤ 1,360,000,000)",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A072832-counts",
+   "source": "OEIS A072832 (McCranie 2012)",
+   "claim": "In the first 49,999,999 differences, 1 occurs four times, 36.9% are 2, and some values have not occurred",
+   "result": "first 49,999,999: 1 occurs 4 times, 36.93% are 2, largest difference 758, 606 values ≤ 758 never occur (smallest: 6, 11, 14, 16, 18, 21, 23, 26)",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A072832-two-three",
+   "source": "OEIS A072832 (Navarrete 2017)",
+   "claim": "The combined frequency of differences 2 and 3 approaches 50% (49.9% in the first 10,000)",
+   "result": "49.87% in the first 10,000; 50.62% in the first 1,000,000; 50.64% in the first 10,000,000; 50.63% in the first 100,601,776",
+   "status": "note"
+  },
+  {
+   "id": "oeis-line",
+   "source": "OEIS A002858 (Sloane 2006)",
+   "claim": "The first 3 million terms lie very close to the line 13.51·n",
+   "result": "U(3,000,000)/3,000,000 = 13.5162; U(100,601,777)/100,601,777 = 13.5186",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A307331",
+   "source": "OEIS A307331 (Gibbs & McCranie 2017)",
+   "claim": "Number of Ulam numbers below 10^n: 6, 26, 125, 827, 7584, 74083, 740368, 7399353, 73976842, 739778038, …",
+   "result": "a(1) = 6, a(2) = 26, a(3) = 125, a(4) = 827, a(5) = 7,584, a(6) = 74,083, a(7) = 740,368, a(8) = 7,399,353, a(9) = 73,976,842: all match (n = 10..12 are beyond this census)",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A307331-powers",
+   "source": "OEIS A307331",
+   "claim": "Up to 10^12 the only powers of 10 that are Ulam numbers are 10^6 and 10^11",
+   "result": "up to 1,360,000,000: 10^e is an Ulam number only for e = 6",
+   "status": "holds"
+  },
+  {
+   "id": "gibbs-density",
+   "source": "Gibbs & McCranie 2017 (via OEIS A307331)",
+   "claim": "Density estimated from counts to 10^12 as ~0.073979",
+   "result": "100,601,777 / 1,360,000,000 = 0.073972",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A033629",
+   "source": "OEIS A033629 b-file (van Tol)",
+   "claim": "Numbers that are not the sum of two distinct Ulam numbers, 11,944 terms up to 2^16",
+   "result": "all match; counting function (not in the OEIS): 10 ≤ 10^2, 130 ≤ 10^3, 1,754 ≤ 10^4, 18,298 ≤ 10^5, 185,879 ≤ 10^6, 1,861,314 ≤ 10^7, 18,623,068 ≤ 10^8, 186,241,265 ≤ 10^9; share 0.18625 at 1,360,000,000",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-wilson-period",
+   "source": "OEIS A002858 (D. W. Wilson)",
+   "claim": "The terms form dense clumps separated by sparse gaps, with period 21.601584+",
+   "result": "2π/(5λ − 4π) = 21.601584 with the refined λ: the period is the alias of the 5th harmonic of λ; |S|/K at 2π/21.601584 is 0.593 (at λ: 0.799)",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-wilson-ratio",
+   "source": "OEIS A002858 (McCranie 2008)",
+   "claim": "The ratio of that period (21.6+) to the mean gap (1 in 13.52) is very close to 8/5",
+   "result": "21.601584 / 13.5186 = 1.59791 (8/5 = 1.6)",
+   "status": "note"
+  },
+  {
+   "id": "steinerberger-lambda",
+   "source": "Steinerberger 2015",
+   "claim": "λ ≈ 2.5714474995 makes Σ cos(λ·U(n)) ≈ −0.8·N",
+   "result": "the argmax of |Σ e^{iθU}| over all 100,601,777 terms is θ = 2.57144749848 (printed value differs by 1.02e-9); |S|/K = 0.79857 there, 0.73560 at the printed value",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A100729-A100730",
+   "source": "OEIS A100729, A100730",
+   "claim": "Period of the first differences and fundamental difference of U(2, 2n+1)",
+   "result": "n = 2..20: all match (shift register x^{v+1} + x^v + 1)",
+   "status": "holds"
+  },
+  {
+   "id": "oeis-A100729-akeran",
+   "source": "OEIS A100729 (Akeran)",
+   "claim": "a(2^k − 1) = 3^(k+1) − 1",
+   "result": "a(3) = 26, a(7) = 80, a(15) = 242",
+   "status": "holds"
+  }
+ ]
+}
