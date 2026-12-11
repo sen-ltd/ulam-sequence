@@ -128,3 +128,10 @@ The census writes `runs/census.json` and the terms to `runs/.cache/terms-<N>.bin
 ## License
 
 MIT © SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/ulam-sequence/
+- 📝 記事: https://qiita.com/sen-ltd/items/2e0fbdf6f0c89a7c06f0
+<!-- /sen-publish:links -->
